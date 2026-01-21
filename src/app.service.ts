@@ -42,11 +42,11 @@ export class AppService {
     let result = '';
 
     if (hours > 0) {
-      result += `${hours}ч `;
+      result += `${hours} ч. `;
     }
 
     if (minutes > 0 || hours === 0) {
-      result += `${minutes}мин`;
+      result += `${minutes} мин.`;
     }
 
     return result.trim();
